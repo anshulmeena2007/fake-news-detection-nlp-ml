@@ -1,0 +1,86 @@
+{
+  "Logistic Regression": {
+    "accuracy": 1.0,
+    "precision_fake": 1.0,
+    "recall_fake": 1.0,
+    "f1_fake": 1.0,
+    "precision_real": 1.0,
+    "recall_real": 1.0,
+    "f1_real": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "confusion_matrix": [
+      [
+        8,
+        0
+      ],
+      [
+        0,
+        8
+      ]
+    ]
+  },
+  "Multinomial Naive Bayes": {
+    "accuracy": 1.0,
+    "precision_fake": 1.0,
+    "recall_fake": 1.0,
+    "f1_fake": 1.0,
+    "precision_real": 1.0,
+    "recall_real": 1.0,
+    "f1_real": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "confusion_matrix": [
+      [
+        8,
+        0
+      ],
+      [
+        0,
+        8
+      ]
+    ]
+  },
+  "Linear SVM (Calibrated)": {
+    "accuracy": 1.0,
+    "precision_fake": 1.0,
+    "recall_fake": 1.0,
+    "f1_fake": 1.0,
+    "precision_real": 1.0,
+    "recall_real": 1.0,
+    "f1_real": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "confusion_matrix": [
+      [
+        8,
+        0
+      ],
+      [
+        0,
+        8
+      ]
+    ]
+  },
+  "Random Forest": {
+    "accuracy": 0.875,
+    "precision_fake": 1.0,
+    "recall_fake": 0.75,
+    "f1_fake": 0.8571428571428571,
+    "precision_real": 0.8,
+    "recall_real": 1.0,
+    "f1_real": 0.8888888888888888,
+    "macro_f1": 0.873015873015873,
+    "weighted_f1": 0.873015873015873,
+    "confusion_matrix": [
+      [
+        6,
+        2
+      ],
+      [
+        0,
+        8
+      ]
+    ]
+  }
+}
